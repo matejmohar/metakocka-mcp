@@ -3,6 +3,7 @@
 [![npm](https://img.shields.io/npm/v/metakocka-mcp)](https://www.npmjs.com/package/metakocka-mcp)
 [![CI](https://github.com/matejmohar/metakocka-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/matejmohar/metakocka-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![plug.directory](https://plug.directory/badge?server=io.github.matejmohar/metakocka-mcp&stars=off)](https://plug.directory/servers/io.github.matejmohar/metakocka-mcp)
 
 An open-source [Model Context Protocol](https://modelcontextprotocol.io) server for
 [Metakocka](https://www.metakocka.si), the Slovenian ERP and e-commerce back office.
