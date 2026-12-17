@@ -1,6 +1,7 @@
 {
   "name": "metakocka-mcp",
-  "version": "0.12.2",
+  "version": "0.12.3",
+  "mcpName": "io.github.matejmohar/metakocka-mcp",
   "description": "Model Context Protocol (MCP) server for the Metakocka ERP — let Claude and other AI assistants read your documents, invoices, products, stock and partners.",
   "keywords": [
     "mcp",
@@ -45,7 +46,7 @@
     "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
     "prepublishOnly": "npm run typecheck && npm test && npm run build",
     "pack:mcpb": "node scripts/build-mcpb.mjs",
-    "version": "node scripts/sync-version.mjs && git add manifest.json src/version.ts",
+    "version": "node scripts/sync-version.mjs && git add manifest.json server.json src/version.ts",
     "doctor": "node --env-file=.env dist/index.js --check"
   },
   "dependencies": {

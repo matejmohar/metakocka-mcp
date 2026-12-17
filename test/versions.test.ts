@@ -11,6 +11,21 @@ describe("release metadata", () => {
     expect(VERSION).toBe(pkg.version);
   });
 
+  it("keeps the MCP Registry entry (server.json) in sync with package.json", () => {
+    const pkg = json("package.json");
+    const server = json("server.json") as {
+      name: string;
+      version: string;
+      description: string;
+      packages: { registryType: string; identifier: string; version: string }[];
+    };
+    // The registry checks that the npm package's mcpName matches the server name.
+    expect(pkg.mcpName).toBe(server.name);
+    expect(server.version).toBe(pkg.version);
+    expect(server.description.length).toBeLessThanOrEqual(100);
+    expect(server.packages).toEqual([expect.objectContaining({ registryType: "npm", identifier: pkg.name, version: pkg.version })]);
+  });
+
   it("maps every extension setting to an environment variable the server reads", () => {
     const manifest = json("manifest.json") as {
       user_config: Record<string, { required?: boolean; default?: unknown }>;
