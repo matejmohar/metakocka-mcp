@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.matejmohar/metakocka-mcp",
+  "title": "Metakocka",
+  "description": "Ask about your Metakocka ERP: documents, invoices, stock, products and partners.",
+  "repository": {
+    "url": "https://github.com/matejmohar/metakocka-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://martej.com",
+  "version": "0.12.3",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "metakocka-mcp",
+      "version": "0.12.3",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "METAKOCKA_COMPANY_ID",
+          "description": "Your Metakocka company ID (shown once API access is enabled in Metakocka).",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "METAKOCKA_SECRET_KEY",
+          "description": "Your Metakocka API secret key.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "METAKOCKA_BASE_URL",
+          "description": "Another Metakocka installation's address. Default: https://main.metakocka.si",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "METAKOCKA_WRITE",
+          "description": "Comma-separated areas Claude may write to, e.g. offers,invoices. Default: read-only. See docs/writing.md.",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
